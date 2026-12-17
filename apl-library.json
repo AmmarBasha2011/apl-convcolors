@@ -1,0 +1,20 @@
+{
+  "name": "convcolors",
+  "package": "convcolors",
+  "version": "1.0.0",
+  "title": "مكتبة convcolors للغة APL",
+  "description": "مكتبة convcolors للغة APL. كلمات عربية للغة APL تلف حزمة convcolors.",
+  "entry": "convcolors_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "convcolors"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "convcolors"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-convcolors"
+}
